@@ -1,0 +1,12 @@
+{
+  "version": "2.0.1",
+  "minVersion": "2.0.0",
+  "forceUpdate": false,
+  "active": true,
+  "packageType": "installer",
+  "architecture": "x64",
+  "download_url": "",
+  "size": 0,
+  "sha256": "",
+  "changelog": "Nội dung thay đổi của bản phát hành."
+}
