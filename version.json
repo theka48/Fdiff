@@ -5,8 +5,8 @@
   "active": true,
   "packageType": "installer",
   "architecture": "x64",
-  "download_url": "",
-  "size": 0,
-  "sha256": "",
-  "changelog": "Nội dung thay đổi của bản phát hành."
+  "download_url": "https://github.com/theka48/Fdiff/releases/download/v2.0.1/FDiff.exe",
+  "size": 24136704,
+  "sha256": "1dcc9adc94023c69b7f4d3d6df276eea296f499512c9aef65ca68929c5decccc",
+  "changelog": "Test."
 }
