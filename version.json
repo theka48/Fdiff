@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4",
-  "minVersion": "2.0.3",
+  "version": "2.0.5",
+  "minVersion": "2.0.4",
   "forceUpdate": false,
   "active": true,
   "packageType": "installer",
