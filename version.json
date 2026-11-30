@@ -6,7 +6,7 @@
   "packageType": "installer",
   "architecture": "x64",
   "download_url": "https://github.com/theka48/Fdiff/releases/download/v2.0.4/FDiff-Setup-2.0.4.exe",
-  "size": 21291793,
-  "sha256": "162491bfa146942f1ad260de4e7662b9c74e669418b9f3a76d754559ec6cca90",
+  "size": 21292931,
+  "sha256": "32c3b0a7f95ac4d8d64cffd79687d5f9b640a047ba70c24d523899e0337f5cb8",
   "changelog": ""
 }
