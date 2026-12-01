@@ -1,12 +1,12 @@
 {
-  "version": "2.0.6",
-  "minVersion": "2.0.5",
+  "version": "2.0.7",
+  "minVersion": "2.0.7",
   "forceUpdate": false,
   "active": true,
   "packageType": "installer",
   "architecture": "x64",
   "download_url": "https://github.com/theka48/Fdiff/releases/download/v2.0.6/FDiff-Setup-2.0.6.exe",
-  "size": 21308209,
-  "sha256": "b7422c2e48bf9653c7213a03781c91f3c684ebbb1a53a0668367630b15ee7f0a",
+  "size": 21242531,
+  "sha256": "0bd44e44d1a260e30e5117842cf03dc98f26c86032ef45dccd2d015c0b28a641",
   "changelog": ""
 }
