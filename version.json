@@ -6,7 +6,7 @@
   "packageType": "installer",
   "architecture": "x64",
   "download_url": "https://github.com/theka48/Fdiff/releases/download/v2.0.8/FDiff-Setup-2.0.8.exe",
-  "size": 21244406,
-  "sha256": "14c88a31caff3afd4e18fc589273dd397d785b5328a85c223392a4c05f286840",
+  "size": 21782344,
+  "sha256": "10114f21ad9b23a36814b009cbbaf51f209f193dc70869d47cead0a7a0328156",
   "changelog": ""
 }
